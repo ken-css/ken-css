@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Kenneth (Ken) Okafor
+# 👋 Hi, I'm Kenneth Okafor
 
 ### CUSTOMER SUPPORT SPECIALIST | SaaS SUPPORT OPERATIONS | CUSTOMER EXPERIENCE
 
